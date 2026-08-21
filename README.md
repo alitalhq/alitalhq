@@ -3,7 +3,6 @@
 Computer Engineering student at Marmara University, focused on Embedded Systems & Robotics Automation.
 
 I build the layer where software meets real hardware - motors, sensors, cameras and microcontrollers - writing ROS 2 nodes on the Linux side and C/C++ firmware on the MCU side, then making the two talk reliably in real time.
-
 My focus areas are autonomous systems, flight control software, real-time software, and low-level embedded development - writing device drivers, working with RTOS internals, and bringing up peripherals over I2C, SPI and UART.
 
 Right now I'm porting Zephyr RTOS to the T3 Gemstone board - board support, drivers and bring-up - and working on augmented reality on the side.
